@@ -1,13 +1,13 @@
 {
   "main": "node_modules/expo/AppEntry.js",
   "scripts": {
-    "start": "expo start",
+    "start": "node init && expo start",
     "android": "expo start --android",
     "ios": "expo start --ios",
     "web": "expo start --web",
     "eject": "expo eject",
-    "build:apk": "expo build:android -t apk",
-    "build:app-bundle": "expo build:android -t app-bundle"
+    "build:apk": "node init && expo build:android -t apk",
+    "build:app-bundle": "node init && expo build:android -t app-bundle"
   },
   "dependencies": {
     "@react-navigation/bottom-tabs": "^6.0.9",
